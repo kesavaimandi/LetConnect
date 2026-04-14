@@ -1,0 +1,10 @@
+{
+  "2rhsz1": {
+    "endpoint": "https://updates.push.services.mozilla.com/wpush/v2/gAAAAABp3jwEbrAOSKeax00SDdICA5oII_88ZSWX9TBqZ3ncvs9airMVJ2GUV7pW4uVVsD9Jk2-Rb3qqNUEwJYS-24-M1eCGQNKCjcYQNWZufM5WcsFbtbeODIYwJiDn3erpfwAyIsgVFz1KBts--mhwLowRi9mhZ5Wbw-g4sEWUGkD7SY9FK7c",
+    "expirationTime": null,
+    "keys": {
+      "auth": "3AD-txembEG71_iFqol8bQ",
+      "p256dh": "BEsk5oopPMEj-FWq826GKIXc02Kz1LGDKuSFKlXsjC6K-f6UynNu8s52Noqs88iCITgkfqiPXf7q8z1Ccl1bDss"
+    }
+  }
+}
